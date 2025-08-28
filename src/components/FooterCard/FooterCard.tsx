@@ -63,7 +63,7 @@ export const FooterCard: React.FC<React.PropsWithChildren<FooterCardProps>> = ({
           <li key={name}>
             <Body>
               {external ? (
-                <a target="_blank" rel="noopener noreferrer" href={href}>
+                <a target="_blank" rel="noopener noreferrer" role="directory" aria-hidden="true" href={href}>
                   {name}
                 </a>
               ) : (
