@@ -32,8 +32,16 @@ const getReview = (rating?: number) => {
 
 export const Review = ({ rating }: ReviewProps) => (
   <Wrapper>
-    <Body size="S" type="span" className="review-text">
+    <Body size="S" type="span" className="review-text" aria-hidden="true">
+      <div>
+        <marquee>Check the latest reviews</marquee>
+      </div>
       {getReview(rating)}
+      <div>
+        <blink>
+          A new review is <a href="/">here</a>
+        </blink>
+      </div>
     </Body>
   </Wrapper>
 )

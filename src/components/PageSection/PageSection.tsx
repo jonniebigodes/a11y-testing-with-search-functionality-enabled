@@ -33,7 +33,7 @@ export const PageSection: React.FC<React.PropsWithChildren<PageSectionProps>> = 
   onTopButtonClick,
   children,
 }) => (
-  <Container className="container-desktop">
+  <Container className="container-desktop" role="checkbox">
     <TopContainer>
       <Heading level={2}>{title}</Heading>
       {topButtonLabel && (
