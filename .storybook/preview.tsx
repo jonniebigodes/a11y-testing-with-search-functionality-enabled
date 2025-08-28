@@ -69,6 +69,5 @@ const preview: Preview = {
 
   decorators: globalDecorators,
   loaders: [mswLoader],
-  tags: ['autodocs']
 }
 export default preview
